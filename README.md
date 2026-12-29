@@ -81,3 +81,5 @@ Do not convert this checklist into ceremonial paperwork. Apply the checks that m
 ## License and attribution
 
 This library is licensed under the [MIT License](LICENSE). Copyright (c) 2026 xenxaarn.
+
+| `professional-readme-engineering/` | Researching, writing, designing, and auditing professional GitHub README files |
