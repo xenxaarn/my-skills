@@ -1,10 +1,10 @@
-⸻
-
+---
 name: professional-readme-engineering
 description: Research, architect, write, redesign, and audit professional GitHub README.md files for open-source projects, developer tools, libraries, frameworks, CLIs, applications, APIs, and technical products. Use when creating or improving repository documentation, project introductions, installation guides, usage examples, feature showcases, and contributor documentation. Enforces repository-grounded accuracy, distinctive presentation, excellent information architecture, practical developer onboarding, and verified instructions.
 version: 1.0.0
+---
 
-Professional README Engineering
+# Professional README Engineering
 
 1. Purpose
 

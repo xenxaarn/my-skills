@@ -19,6 +19,7 @@ A curated set of specialist instructions for research, design, software engineer
 | `reverse-engineering/` | Analysis of binaries, formats, protocols, and opaque software |
 | `windows-kernel-security-research/` | Windows kernel, driver, debugging, and security research |
 | `application-security-engineering/` | Threat modeling, secure code review, authorized testing, and remediation |
+| `professional-readme-engineering/` | Researching, writing, designing, and auditing professional GitHub README files |
 
 ## Installation and use
 
@@ -81,5 +82,3 @@ Do not convert this checklist into ceremonial paperwork. Apply the checks that m
 ## License and attribution
 
 This library is licensed under the [MIT License](LICENSE). Copyright (c) 2026 xenxaarn.
-
-| `professional-readme-engineering/` | Researching, writing, designing, and auditing professional GitHub README files |
